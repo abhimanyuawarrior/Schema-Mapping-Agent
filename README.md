@@ -5,7 +5,7 @@ A lightweight Python package that maps dataset column names to canonical names u
 ## Install for local development
 
 ```bash
-pip install -e .
+pip install schema_mapper 
 ```
 
 ## Quick start
